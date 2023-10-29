@@ -1,7 +1,7 @@
 Welcome to the true_battlebot wiki!
 
-[Setup SSH](./ssh_setup.md)
+[Setup SSH](./SSH-Setup.md)
 
-[Ubuntu x86 setup](./x86_setup.md)
+[Ubuntu x86 setup](./Ubuntu-x86-setup.md)
 
-[Run simulation](./run_simulation.md)
+[Run simulation](./Run-simulation.md)

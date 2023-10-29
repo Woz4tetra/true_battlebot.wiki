@@ -30,6 +30,10 @@ Install the toolkit
 - `simulation` key should be replaced with the robot name if the machine is running a robot.
 - The second `simulation` key should be replaced with the name of the map. For example: `3lb_arena`
 
+To use a cached build for quicker build times, run this:
+
+`~/true_battlebot/docker/scripts/build_ros_ws`
+
 # Setup VS Code
 
 ## Installation
@@ -95,7 +99,7 @@ If you don't see that version, you must install it locally using the steps above
 
 To use VS Code as your primary Unity editor, [follow this guide](https://code.visualstudio.com/docs/other/unity).
 
-If you're on Ubuntu, I found [this guide from Microsoft](https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#2004) helpful
+[This guide from Microsoft](https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#2004) works
 for installing dotnet. Install dotnet 7.
 
 If Omnisharp fails to start, this could be the reason: https://github.com/OmniSharp/omnisharp-vscode/issues/5504

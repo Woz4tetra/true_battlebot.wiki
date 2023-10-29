@@ -2,7 +2,7 @@
 
 ## Install docker
 
-`~/true_battlebot/docker/scripts/install_docker_dependencies`
+`sudo ~/true_battlebot/docker/scripts/install_docker_dependencies ${USER}`
 
 When it asks for a username and password, use your docker login credentials.
 
@@ -17,7 +17,7 @@ https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
 Install the toolkit
 
-`~/true_battlebot/docker/scripts/install_nvidia_container_toolkit`
+`sudo ~/true_battlebot/docker/scripts/install_nvidia_container_toolkit`
 
 ## Build container
 

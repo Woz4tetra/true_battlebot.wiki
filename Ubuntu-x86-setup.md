@@ -1,23 +1,19 @@
 # Build container
 
-## Install docker
-
-`sudo ~/true_battlebot/docker/scripts/install_docker_dependencies ${USER}`
-
-When it asks for a username and password, use your docker login credentials.
-
-Create an account here: https://hub.docker.com/signup
-
-## Install NVidia Container Toolkit
+## Install NVidia drivers
 
 If you have an NVidia GPU, install relevant drivers.
 This section is only required if you are training a model or running a robot.
 
 https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
-Install the toolkit
+## Run host setup script
 
-`sudo ~/true_battlebot/docker/scripts/install_nvidia_container_toolkit`
+`~/true_battlebot/docker/scripts/setup_host.sh`
+
+When it asks for a username and password, use your docker login credentials.
+
+Create an account here: https://hub.docker.com/signup
 
 ## Build container
 

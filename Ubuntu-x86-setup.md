@@ -21,7 +21,7 @@ Create an account here: https://hub.docker.com/signup
 
 - This will take a while.
 
-`~/true_battlebot/docker/scripts/clean_build_ros_ws simulation simulation`
+`~/true_battlebot/docker/scripts/clean_build_ros_ws simulation 3lb`
 
 - `simulation` key should be replaced with the robot name if the machine is running a robot.
 - The second `simulation` key should be replaced with the name of the map. For example: `3lb_arena`

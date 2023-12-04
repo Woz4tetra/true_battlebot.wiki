@@ -11,6 +11,8 @@ SHA256:?? ??@??
 The key's randomart image is:
 ??
 ```
+- Install openssh server: `sudo apt-get install openssh-server`
+- Copy to authorized keys: `cp ~/.ssh/id_rsa.pub ~/.ssh/authorized_keys`  You can now log in with the key.
 
 # Setup git
 

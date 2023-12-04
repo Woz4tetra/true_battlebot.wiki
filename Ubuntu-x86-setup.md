@@ -101,4 +101,4 @@ If Omnisharp fails to start, this could be the reason: https://github.com/OmniSh
 
 # Install Foxglove Studio
 
-Follow instructions here: https://foxglove.dev/foxglove-studio/
+Follow instructions here: https://foxglove.dev/download

@@ -9,7 +9,7 @@ https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
 ## Run host setup script
 
-`~/true_battlebot/docker/scripts/setup_host.sh`
+`~/true_battlebot/install/setup_host`
 
 When it asks for a username and password, use your docker login credentials.
 
